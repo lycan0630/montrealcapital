@@ -101,11 +101,32 @@
 
         footer {
             text-align: center;
-            padding: 40px 20px;
+            padding: 45px 20px;
             color: var(--text-muted);
             font-size: 0.85rem;
             background-color: var(--white);
             border-top: 1px solid #eaeaea;
+        }
+
+        .footer-contact {
+            margin-bottom: 16px;
+            line-height: 1.8;
+            color: var(--text-main);
+            font-size: 0.9rem;
+        }
+
+        .footer-contact a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .footer-contact a:hover {
+            text-decoration: underline;
+        }
+
+        .copyright {
+            color: var(--text-muted);
+            font-size: 0.85rem;
         }
 
         @media (max-width: 768px) {
@@ -207,7 +228,11 @@
     </main>
 
     <footer>
-        &copy; 2026 Montreal Capital. All rights reserved.
+        <div class="footer-contact">
+            <p>88 Connaught Road West, Sheung Wan, Hong Kong</p>
+            <p>Tel: <a href="tel:+85237288888">+852 3728 8888</a> &nbsp;|&nbsp; Fax: +852 3728 8817</p>
+        </div>
+        <p class="copyright">&copy; 2026 Montreal Capital. All rights reserved.</p>
     </footer>
 
 </body>
