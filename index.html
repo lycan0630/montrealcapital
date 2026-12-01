@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Montreal Capital</title>
+    <style>
+        :root {
+            --bg-color: #f9f9fb;
+            --text-main: #1a1a1a;
+            --text-muted: #666666;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--white);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 1px solid #eaeaea;
+        }
+
+        .brand-name {
+            font-size: 2.5rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            color: #000;
+        }
+
+        .brand-tagline {
+            font-size: 1rem;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .grid-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-bottom: 80px;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 4px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            display: block;
+            background-color: #eeeeee;
+        }
+
+        .card-info {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .card-info h3 {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: var(--text-main);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            background-color: var(--white);
+            border-top: 1px solid #eaeaea;
+        }
+
+        @media (max-width: 768px) {
+            .grid-row {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+            .brand-name {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="brand-name">Montreal Capital</div>
+        <div class="brand-tagline">Global Hospitality, Mining Resources & Investment</div>
+    </header>
+
+    <main>
+        <h2 class="section-title">Hotels</h2>
+        <div class="grid-row">
+            
+            <div class="card">
+                <img src="hotel1.jpeg" alt="Luxury Hotel">
+                <div class="card-info">
+                    <h3>Luxury Hotel</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="hotel2.jpeg" alt="Business Hotel">
+                <div class="card-info">
+                    <h3>Business Hotel</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="hotel3.jpeg" alt="Resort & Spa">
+                <div class="card-info">
+                    <h3>Resort & Spa</h3>
+                </div>
+            </div>
+
+        </div>
+
+        <h2 class="section-title">Open-pit Mines</h2>
+        <div class="grid-row">
+            
+            <div class="card">
+                <img src="露天金矿.jpg" alt="Open-pit Gold Mine">
+                <div class="card-info">
+                    <h3>Gold Mine</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="露天铜矿.jpg" alt="Open-pit Copper Mine">
+                <div class="card-info">
+                    <h3>Copper Mine</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="露天煤矿.jpg" alt="Open-pit Coal Mine">
+                <div class="card-info">
+                    <h3>Coal Mine</h3>
+                </div>
+            </div>
+
+        </div>
+
+        <h2 class="section-title">Minerals & Ores</h2>
+        <div class="grid-row">
+            
+            <div class="card">
+                <img src="金矿.jpg" alt="Gold Ore">
+                <div class="card-info">
+                    <h3>Gold</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="铜矿.jpg" alt="Copper Ore">
+                <div class="card-info">
+                    <h3>Copper</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="煤矿.jpg" alt="Coal">
+                <div class="card-info">
+                    <h3>Coal</h3>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Montreal Capital. All rights reserved.
+    </footer>
+
+</body>
+</html>
